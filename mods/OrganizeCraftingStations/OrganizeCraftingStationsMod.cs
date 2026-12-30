@@ -11,6 +11,7 @@ public sealed class OrganizeCraftingStationsMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         // The settings' labels and hints and the "Search items..." hint in the game's language, from the installed fork's catalogues.
         if (OriginalFolder.Find(context) is { } original) context.AddTranslations("organize_the_crafting_stations", original);
 
